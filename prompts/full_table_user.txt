@@ -1,0 +1,8 @@
+Here is a rare disease diagnosis case.
+
+Full candidate variant table (no truncation):
+{candidate_table}
+
+Phenotypic description (HPO terms): {hpo_terms}
+
+List the 20 genes in the table above most likely to be causal for this patient's phenotype, most likely first. Respond with the required JSON only.

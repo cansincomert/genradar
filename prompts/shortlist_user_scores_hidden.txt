@@ -1,0 +1,8 @@
+Here is a rare disease diagnosis case.
+
+Exomiser gene/variant prioritisation summary (top 5 of 20 candidates):
+{gene_blocks}
+
+Phenotypic description (HPO terms): {hpo_terms}
+
+Rank these 5 genes from most to least likely to be causal for this patient's phenotype, using the variant evidence as primary evidence and the phenotype as supporting context. Respond with the required JSON only.

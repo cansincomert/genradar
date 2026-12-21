@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript below."
+title: "GenRADAR: Gene Reranking Assessment by Depth, Agreement and Reference Selection in Rare Disease"
+type: software
+authors:
+  - family-names: "Cömert"
+    given-names: "Cansın"
+  - family-names: "Türkmeneli"
+    given-names: "Kenan"
+  - family-names: "Kalyon"
+    given-names: "Oğuzhan"
+  - family-names: "Turan"
+    given-names: "Mehmet"
+repository-code: "https://github.com/cansincomert/genradar"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "GenRADAR: Gene Reranking Assessment by Depth, Agreement and Reference Selection in Rare Disease"
+  authors:
+    - family-names: "Cömert"
+      given-names: "Cansın"
+    - family-names: "Türkmeneli"
+      given-names: "Kenan"
+    - family-names: "Kalyon"
+      given-names: "Oğuzhan"
+    - family-names: "Turan"
+      given-names: "Mehmet"
+  year: 2026
+  notes: "Manuscript in preparation."
